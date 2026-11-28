@@ -1,0 +1,24 @@
+﻿<Window x:Class="Getting_real.CreateCustomer"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Getting_real"
+        mc:Ignorable="d"
+        Title="CreateCustomer" Height="400" Width="400">
+    <Grid>
+        <TextBox x:Name="txtbFirstName" HorizontalAlignment="Left" Margin="240,107,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120" RenderTransformOrigin="0.55,0.592"/>
+        <TextBox x:Name="txtbNr" HorizontalAlignment="Left" Margin="240,203,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120"/>
+        <Label x:Name="lbl_FirstName" Content="Indtast dit fornavn" HorizontalAlignment="Left" Margin="35,103,0,0" VerticalAlignment="Top"/>
+        <Label x:Name="lblNr" Content="Indtast dit telefonnummer" HorizontalAlignment="Left" Margin="35,199,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.063,-0.307"/>
+        <Image x:Name="Logo" HorizontalAlignment="Left" Height="83" Margin="35,10,0,0" VerticalAlignment="Top" Width="86" Source="/Views/Billede Vekto.png"/>
+        <Label x:Name="lbl_kunde" Content="Kunde information" HorizontalAlignment="Left" Margin="174,34,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.126,-0.322" Height="34" Width="159"/>
+        <Label x:Name="lblLastName" Content="Indtast dit efternavn" HorizontalAlignment="Left" Margin="35,151,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.494,0.171"/>
+        <TextBox x:Name="txtbLastName" HorizontalAlignment="Left" Margin="240,155,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120"/>
+        <Button x:Name="btAdd" Content="Tilføj" HorizontalAlignment="Left" Margin="309,294,0,0" VerticalAlignment="Top" Width="41" Click="btAdd_Click"/>
+        <Button x:Name="btReturn" Content="Tilbage" HorizontalAlignment="Left" Margin="240,294,0,0" VerticalAlignment="Top" Click="btReturn_Click"/>
+        <Label x:Name="lblEmail" Content="Indtast din email" HorizontalAlignment="Left" Margin="35,249,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="txtbEmail" HorizontalAlignment="Left" Margin="240,253,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120"/>
+
+    </Grid>
+</Window>

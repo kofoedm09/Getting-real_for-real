@@ -38,5 +38,12 @@ namespace Getting_real
         {
 
         }
+
+        private void btNewCustomer_Click(object sender, RoutedEventArgs e)
+        {
+            CreateCostumer create = new CreateCostumer();
+            create.Show();
+            Close();
+        }
     }
 }

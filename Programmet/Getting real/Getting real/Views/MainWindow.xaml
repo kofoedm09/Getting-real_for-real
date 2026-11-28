@@ -101,8 +101,8 @@
                     </Border>
 
                     <!-- Eneste "+ Ny kunde" knap -->
-                    <Button Grid.Row="2" Content="+ Ny kunde" Style="{StaticResource PrimaryButtonStyle}" 
-                            Command="{Binding OpenNewCustomerCommand}" Margin="0,0,0,16"/>
+                    <Button x:Name="btNewCustomer" Grid.Row="2" Content="+ Ny kunde" Style="{StaticResource PrimaryButtonStyle}" 
+                            Command="{Binding OpenNewCustomerCommand}" Margin="0,0,0,16" Click="btNewCustomer_Click"/>
 
                     <!-- Kundeliste -->
                     <ListBox Grid.Row="3" ItemsSource="{Binding FilteredCustomers}" SelectedItem="{Binding SelectedCustomer}"
