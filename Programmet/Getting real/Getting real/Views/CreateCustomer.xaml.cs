@@ -1,4 +1,6 @@
-﻿using Getting_real.Models;
+﻿using Getting_real.Application.Interfaces;
+using Getting_real.Infastructure.Repositories;
+using Getting_real.Models;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -20,6 +22,7 @@ namespace Getting_real
     /// </summary>
     public partial class CreateCustomer : Window
     {
+      
         public User CreateUser { get; set; }
         public CreateCustomer()
         {
@@ -27,16 +30,23 @@ namespace Getting_real
 
         }
 
+        private readonly ICustomerRepository repository = new CustomerFileRepository();
+
         private void btAdd_Click(object sender, RoutedEventArgs e)
         {
-            try
+            if (string.IsNullOrWhiteSpace(txtbFirstName.Text) ||
+                string.IsNullOrWhiteSpace(txtbLastName.Text) ||
+                string.IsNullOrWhiteSpace(txtbEmail.Text) ||
+                !int.TryParse(txtbNr.Text, out int number) ||
+                !int.TryParse(txtbCustomerNumber.Text, out int CustomerNumber))
             {
-                User CreateUser = new User(txtbFirstName.Text, txtbLastName.Text, int.Parse(txtbNr.Text), txtbEmail.Text);
+                MessageBox.Show("Udfyld venligst alle felterne korrekt");
+                return;
             }
-            catch
-            {
-                MessageBox.Show("Udfyld venligst alle felterne");
-            }
+
+            repository.CreateUser(txtbFirstName.Text, txtbLastName.Text, number, txtbEmail.Text, CustomerNumber);
+
+            MessageBox.Show("Kunden er gemt i:\n" + repository.FilePath);
         }
 
         private void btReturn_Click(object sender, RoutedEventArgs e)

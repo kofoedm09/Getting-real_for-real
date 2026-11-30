@@ -12,13 +12,15 @@ namespace Getting_real.Models
         public string LastName;
         public int Number;
         public string Email;
+        public int CustomerID;
 
-        public User(string name, string lastName, int number, string email)
+        public User(string name, string lastName, int number, string email, int customerID)
         {
             Name = name;
             LastName = lastName;
             Number = number;
             Email = email;
+            CustomerID = customerID;
         }
         
         public string GetName()
@@ -36,6 +38,10 @@ namespace Getting_real.Models
         public string GetEmail()
         {
             return Email;
+        }
+        public int GetCustomerID()
+        {
+            return CustomerID;
         }
     }
 }
