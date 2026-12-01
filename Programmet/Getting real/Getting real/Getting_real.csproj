@@ -61,12 +61,15 @@
       <SubType>Designer</SubType>
     </ApplicationDefinition>
     <Compile Include="Application\Interfaces\ICustomerRepository.cs" />
+    <Compile Include="Application\Interfaces\IRepairCaseRepository.cs" />
     <Compile Include="Application\Interfaces\RepairCaseRepository.cs" />
     <Compile Include="Infastructure\Repositories\CustomerFileRepository.cs" />
+    <Compile Include="Infastructure\Repositories\RepairCaseFileRepository.cs" />
     <Compile Include="Models\Customer.cs" />
     <Compile Include="Models\RepairCase.cs" />
     <Compile Include="StatusEnum.cs" />
     <Compile Include="ViewModels\CustomerViewModel.cs" />
+    <Compile Include="ViewModels\RepairCaseViewModel.cs" />
     <Compile Include="Views\CreateCustomer.xaml.cs">
       <DependentUpon>CreateCustomer.xaml</DependentUpon>
     </Compile>

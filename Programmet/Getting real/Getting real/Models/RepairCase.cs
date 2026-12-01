@@ -27,6 +27,16 @@ namespace Getting_real
 			set { defectDesc = value; }
 		}
 
+		//Description of defect header for bicycle
+		private string defectHeader;
+
+		public string DefectHeader
+		{
+			get { return defectHeader; }
+			set { defectHeader = value; }
+		}
+
+
 		//Status of repaircase
 		private StatusEnum status;
 		public StatusEnum Status
@@ -51,10 +61,33 @@ namespace Getting_real
 			set { endDate = value; }
 		}
 
+		//Frame number of bicycle
+		private int frameNumber;
 
-        //Constructor runs when new RepairCase is created
-        public RepairCase()
+		public int FrameNumber
+		{
+			get { return frameNumber; }
+			set { frameNumber = value; }
+		}
+
+		//Model of bicycle
+		private string model;
+
+		public string Model
+		{
+			get { return model; }
+			set { model = value; }
+		}
+
+
+
+		//Constructor runs when new RepairCase is created
+		public RepairCase(string defectDesc, string defectHeader, int frameNumber, string model)
         {
+			DefectDesc = defectDesc;
+			DefectHeader = defectHeader;
+			FrameNumber = frameNumber;
+			Model = model;
 			//repairNumber set to caseNumAuto  // caseNumAuto updated by +1 afterwards
             repairNumber = caseNumAuto;
             caseNumAuto += 1;
@@ -62,7 +95,6 @@ namespace Getting_real
             status = StatusEnum.Oprettet;
 			//startDate for the RepairCase is set
 			startDate = DateTime.Now;
-
         }
     }
 }

@@ -1,4 +1,6 @@
-﻿using System;
+﻿using Getting_real.Application.Interfaces;
+using Getting_real.Infastructure.Repositories;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -19,9 +21,24 @@ namespace Getting_real
     /// </summary>
     public partial class NewRepairCaseWPF : Window
     {
+        private readonly IRepairCaseRepository repository = new RepairCaseFileRepository();
         public NewRepairCaseWPF()
         {
             InitializeComponent();
+        }
+        private void btAdd_Click(object sender, RoutedEventArgs e)
+        {
+            if (!int.TryParse(tbStelNummer.Text, out int FrameNumber) ||
+                string.IsNullOrWhiteSpace(tbModel.Text) ||
+                string.IsNullOrWhiteSpace(tbFejlOverskrift.Text) ||
+                string.IsNullOrWhiteSpace(tbFejlBeksrivelse.Text))
+            {
+                MessageBox.Show("Alle felterne skal være udfyldt");
+                return;
+            }
+            repository.CreateRepairCase(tbFejlOverskrift.Text, tbModel.Text, FrameNumber, tbFejlBeksrivelse.Text);
+
+            Close();
         }
 
         private void tbStelNummer_TextChanged(object sender, TextChangedEventArgs e)
@@ -29,7 +46,7 @@ namespace Getting_real
 
         }
 
-        private void Model_TextChanged(object sender, TextChangedEventArgs e)
+        private void tbModel_TextChanged(object sender, TextChangedEventArgs e)
         {
 
         }
@@ -48,5 +65,7 @@ namespace Getting_real
         {
 
         }
+
+        
     }
 }

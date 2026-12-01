@@ -45,8 +45,8 @@
     </Window.Resources>
     <Grid>
 
-        <Button Content="Opret" Style="{StaticResource PrimaryButtonStyle}" 
-        Command="{Binding OpenNewCustomerCommand}" Margin="415,353,245,41"/>
+        <Button x:Name="btAdd" Content="Opret" Style="{StaticResource PrimaryButtonStyle}" 
+        Command="{Binding OpenNewCustomerCommand}" Margin="415,353,245,41" Click="btAdd_Click"/>
         <Button Content="Fortryd" Style="{StaticResource PrimaryButtonStyle}" 
         Command="{Binding OpenNewCustomerCommand}" Margin="578,353,82,41"/>
         <TextBox x:Name="tbFejlOverskrift" HorizontalAlignment="Left" Margin="415,139,0,0" TextWrapping="Wrap" Text="Indtast overskrift" VerticalAlignment="Top" Width="200" Height="22" TextChanged="tbFejlOverskrift_TextChanged"/>
@@ -56,7 +56,7 @@
         <Label Content="Model:" HorizontalAlignment="Left" Margin="80,167,0,0" VerticalAlignment="Top"/>
         <Label Content="Label:" HorizontalAlignment="Left" Margin="80,0,0,0" VerticalAlignment="Center"/>
         <TextBox x:Name="tbStelNummer" HorizontalAlignment="Left" Margin="196,139,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120" TextChanged="tbStelNummer_TextChanged"/>
-        <TextBox x:Name="Model" HorizontalAlignment="Left" Margin="196,171,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120" TextChanged="Model_TextChanged"/>
+        <TextBox x:Name="tbModel" HorizontalAlignment="Left" Margin="196,171,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120" TextChanged="tbModel_TextChanged"/>
         <TextBox HorizontalAlignment="Left" Margin="196,0,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Center" Width="120" TextChanged="TextBox_TextChanged"/>
         <Button Content="Tilføj" HorizontalAlignment="Left" Margin="648,170,0,0" VerticalAlignment="Top" Style="{StaticResource PrimaryButtonStyle}" Height="20" Width="49" FontSize="10" Padding="0, 0"/>
         <Label Content="Beskrivelse:" HorizontalAlignment="Left" Margin="415,167,0,0" VerticalAlignment="Top"/>
