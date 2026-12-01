@@ -21,29 +21,25 @@ namespace Getting_real
     /// </summary>
     public partial class MainWindow : Window
     {
-        private MainViewModel mvm;
+        private CustomerViewModel cvm;
         public MainWindow()
         {
             InitializeComponent();
-            mvm = new MainViewModel();
-            DataContext = mvm;
+            cvm = new CustomerViewModel();
+            DataContext = cvm;
         }
 
-        private void Button_Click(object sender, RoutedEventArgs e)
+        private void btNewCustomer_Click(object sender, RoutedEventArgs e)
         {
-                    
+            //When the buton is pressed it opens the CreateCoustomer Window and Loads the list of customers
+            CreateCustomer create = new CreateCustomer();
+            create.ShowDialog();
+            cvm.LoadCustomers();
         }
 
         private void Button_Click_Rep(object sender, RoutedEventArgs e)
         {
 
-        }
-
-        private void btNewCustomer_Click(object sender, RoutedEventArgs e)
-        {
-            CreateCustomer create = new CreateCustomer();
-            create.Show();
-            Close();
         }
     }
 }

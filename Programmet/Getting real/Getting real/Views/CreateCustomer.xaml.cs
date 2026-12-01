@@ -21,16 +21,13 @@ namespace Getting_real
     /// Interaction logic for CreateCostumer.xaml
     /// </summary>
     public partial class CreateCustomer : Window
-    {
-      
-        public User CreateUser { get; set; }
+    {  
+        private readonly ICustomerRepository repository = new CustomerFileRepository();
+
         public CreateCustomer()
         {
             InitializeComponent();
-
         }
-
-        private readonly ICustomerRepository repository = new CustomerFileRepository();
 
         private void btAdd_Click(object sender, RoutedEventArgs e)
         {
@@ -46,15 +43,12 @@ namespace Getting_real
 
             repository.CreateUser(txtbFirstName.Text, txtbLastName.Text, number, txtbEmail.Text, CustomerNumber);
 
-            MessageBox.Show("Kunden er gemt i:\n" + repository.FilePath);
+            Close();
         }
 
         private void btReturn_Click(object sender, RoutedEventArgs e)
         {
-            MainWindow mw = new MainWindow();
-            mw.Show();
-            Close();
-            
+            Close();   
         }
     }
 }
