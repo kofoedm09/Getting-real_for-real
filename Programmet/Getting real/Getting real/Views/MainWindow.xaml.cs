@@ -22,11 +22,16 @@ namespace Getting_real
     public partial class MainWindow : Window
     {
         private CustomerViewModel cvm;
+        private RepairCaseViewModel rvm;
         public MainWindow()
         {
             InitializeComponent();
             cvm = new CustomerViewModel();
-            DataContext = cvm;
+            lbCustomers.DataContext = cvm;
+
+
+            rvm = new RepairCaseViewModel();
+            dgRepairCases.DataContext = rvm;
         }
 
         private void btNewCustomer_Click(object sender, RoutedEventArgs e)
@@ -39,6 +44,9 @@ namespace Getting_real
 
         private void Button_Click_Rep(object sender, RoutedEventArgs e)
         {
+            NewRepairCaseWPF create = new NewRepairCaseWPF();
+            create.ShowDialog();
+            rvm.LoadRepairCases();
 
         }
     }

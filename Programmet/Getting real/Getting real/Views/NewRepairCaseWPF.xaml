@@ -46,9 +46,9 @@
     <Grid>
 
         <Button x:Name="btAdd" Content="Opret" Style="{StaticResource PrimaryButtonStyle}" 
-        Command="{Binding OpenNewCustomerCommand}" Margin="415,353,245,41" Click="btAdd_Click"/>
-        <Button Content="Fortryd" Style="{StaticResource PrimaryButtonStyle}" 
-        Command="{Binding OpenNewCustomerCommand}" Margin="578,353,82,41"/>
+        Command="{Binding CreateCustomerRepairCommand}" Margin="415,316,245,78" Click="btAdd_Click"/>
+        <Button x:Name="btRegret" Content="Fortryd" Style="{StaticResource PrimaryButtonStyle}" 
+        Command="{Binding CloseCustomerRepairCommand}" Margin="576,316,84,78" Click="btRegret_Click"/>
         <TextBox x:Name="tbFejlOverskrift" HorizontalAlignment="Left" Margin="415,139,0,0" TextWrapping="Wrap" Text="Indtast overskrift" VerticalAlignment="Top" Width="200" Height="22" TextChanged="tbFejlOverskrift_TextChanged"/>
         <Label Content="Cykel" HorizontalAlignment="Left" Margin="153,98,0,0" VerticalAlignment="Top"/>
         <Label Content="Fejl Overskrift:" HorizontalAlignment="Left" Margin="415,98,0,0" VerticalAlignment="Top"/>

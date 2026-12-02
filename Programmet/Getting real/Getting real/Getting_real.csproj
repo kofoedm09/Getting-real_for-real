@@ -62,7 +62,6 @@
     </ApplicationDefinition>
     <Compile Include="Application\Interfaces\ICustomerRepository.cs" />
     <Compile Include="Application\Interfaces\IRepairCaseRepository.cs" />
-    <Compile Include="Application\Interfaces\RepairCaseRepository.cs" />
     <Compile Include="Infastructure\Repositories\CustomerFileRepository.cs" />
     <Compile Include="Infastructure\Repositories\RepairCaseFileRepository.cs" />
     <Compile Include="Models\Customer.cs" />

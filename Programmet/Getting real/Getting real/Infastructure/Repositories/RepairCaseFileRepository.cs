@@ -77,7 +77,7 @@ namespace Getting_real.Infastructure.Repositories
 
                 string[] parts = line.Split('|'); //splits the line when | is met and puts it in a array
                 if (parts.Length == 4 && //checs of alle the parts are there 
-                    int.TryParse(parts[2], out int parsedFrameNumber))
+                    int.TryParse(parts[2], out int parsedFrameNumber));
                 {
                     repairCase.Add(new RepairCase(parts[0], parts[1], parsedFrameNumber, parts[3]));
                 }

@@ -1,0 +1,7 @@
+Hej|CityBike|984456|Med dig
+erytuoim|uiop|784566|hjbkknkn
+Fejl|Trek|23|Der skal laves noget
+DefectHeader|model|2342344|DefectDesc
+Overskrift|Model|1234567|Beskrivelse
+DU LUGTER|ASDFADS|1234567|MMMMMM
+Fejl|Kildemose|234|Der skal skiftes et jul

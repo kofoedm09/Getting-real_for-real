@@ -1,5 +1,6 @@
 ﻿using Getting_real.Application.Interfaces;
 using Getting_real.Infastructure.Repositories;
+using Getting_real.ViewModels;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -66,6 +67,9 @@ namespace Getting_real
 
         }
 
-        
+        private void btRegret_Click(object sender, RoutedEventArgs e)
+        {
+            Close();
+        }
     }
 }

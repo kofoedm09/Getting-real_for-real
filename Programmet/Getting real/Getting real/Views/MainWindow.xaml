@@ -105,7 +105,7 @@
                             Command="{Binding OpenNewCustomerCommand}" Margin="0,0,0,16" Click="btNewCustomer_Click"/>
 
                     <!-- Kundeliste -->
-                    <ListBox Grid.Row="3" ItemsSource="{Binding FilteredCustomers}" SelectedItem="{Binding SelectedCustomer}"
+                    <ListBox x:Name="lbCustomers" Grid.Row="3" ItemsSource="{Binding FilteredCustomers}" SelectedItem="{Binding SelectedCustomer}"
                              BorderThickness="0" Background="Transparent" HorizontalContentAlignment="Stretch">
                         <ListBox.ItemTemplate>
                             <DataTemplate>
@@ -227,17 +227,17 @@
                             <TextBlock Grid.Row="0" Text="Tidligere og aktive reparationssager" FontSize="18" FontWeight="Bold" 
                                        Foreground="#111827" Margin="0,0,0,16"/>
 
-                            <DataGrid Grid.Row="1" ItemsSource="{Binding SelectedCustomer.Tickets}" 
+                            <DataGrid x:Name="dgRepairCases" Grid.Row="1" ItemsSource="{Binding FilteredRepairCases}" 
                                       SelectedItem="{Binding SelectedTicket}"
                                       AutoGenerateColumns="False" IsReadOnly="True"
                                       Background="White" BorderThickness="0" GridLinesVisibility="Horizontal"
                                       HorizontalGridLinesBrush="#F3F4F6" RowHeight="42" HeadersVisibility="Column">
                                 <DataGrid.Columns>
-                                    <DataGridTextColumn Header="Sags-ID" Binding="{Binding Id}" Width="90"/>
-                                    <DataGridTextColumn Header="Cykel" Binding="{Binding BikeModel}" Width="140"/>
-                                    <DataGridTextColumn Header="Problem" Binding="{Binding ProblemDescription}" Width="*"/>
+                                    <DataGridTextColumn Header="Sags-ID" Binding="{Binding RepairNumber}" Width="90"/>
+                                    <DataGridTextColumn Header="Cykel" Binding="{Binding Model}" Width="140"/>
+                                    <DataGridTextColumn Header="Problem" Binding="{Binding DefectDesc}" Width="*"/>
                                     <DataGridTextColumn Header="Status" Binding="{Binding Status}" Width="120"/>
-                                    <DataGridTextColumn Header="Dato" Binding="{Binding CreatedDate, StringFormat=dd. MMM yyyy}" Width="120"/>
+                                    <DataGridTextColumn Header="Dato" Binding="{Binding StartDate, StringFormat=dd. MMM yyyy}" Width="120"/>
                                 </DataGrid.Columns>
                             </DataGrid>
                         </Grid>
