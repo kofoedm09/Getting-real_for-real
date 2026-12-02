@@ -50,8 +50,6 @@ namespace Getting_real
 			get { return endDate; }
 			set { endDate = value; }
 		}
-
-
         //Constructor runs when new RepairCase is created
         public RepairCase()
         {

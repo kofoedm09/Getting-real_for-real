@@ -84,7 +84,6 @@ namespace Getting_real.Infastructure.Repositories
                     customers.Add(new Customer(parts[0], parts[1], parsedNumber, parts[3], customerNumber));
                 }
             }
-
             return customers;
         }
     }

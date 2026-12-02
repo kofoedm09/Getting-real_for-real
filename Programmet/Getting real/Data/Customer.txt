@@ -1,9 +1,2 @@
-Kristina|Swagger|60679090|kjeldsen@gmail.com
-Morten|Krog|22434321|Morten@superliga.dk
-ersthdjfyky|sdfghjk|123456789|sdfghjkloiuytd
-Karsten|Morten|12345678|Karsten@gmail.com|2
-Fortnite|battlepass|88888888|fortnite@gmail.com|6
-magnus|Kofeod|12345678|mdmdm|2
-magnus|Kofeod|12345678|mdmdm|2
-sd|sd|12|sd|23
-Cecilie|Madsen|12345678|Noget@gmail.com|3
+
+Den |Første|69696969|Denbedste@yahoo.dk|1

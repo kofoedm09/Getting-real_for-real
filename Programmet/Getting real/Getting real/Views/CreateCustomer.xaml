@@ -45,19 +45,22 @@
     </Window.Resources>
 
     <Grid>
-        <TextBox x:Name="txtbFirstName" HorizontalAlignment="Left" Margin="240,107,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120" RenderTransformOrigin="0.55,0.592"/>
-        <TextBox x:Name="txtbNr" HorizontalAlignment="Left" Margin="240,174,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120"/>
         <Label x:Name="lbl_FirstName" Content="Indtast dit fornavn" HorizontalAlignment="Left" Margin="35,103,0,0" VerticalAlignment="Top"/>
-        <Label x:Name="lblNr" Content="Indtast dit telefonnummer" HorizontalAlignment="Left" Margin="35,170,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.063,-0.307"/>
-        <Image x:Name="Logo" HorizontalAlignment="Left" Height="83" Margin="35,10,0,0" VerticalAlignment="Top" Width="86" Source="/Images/Billede Vekto.png"/>
-        <Label x:Name="lbl_kunde" Content="Kunde information" HorizontalAlignment="Left" Margin="174,34,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.126,-0.322" Height="34" Width="159"/>
+        <TextBox x:Name="txtbFirstName" HorizontalAlignment="Left" Margin="240,107,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120" RenderTransformOrigin="0.55,0.592"/>
         <Label x:Name="lblLastName" Content="Indtast dit efternavn" HorizontalAlignment="Left" Margin="35,134,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.494,0.171"/>
         <TextBox x:Name="txtbLastName" HorizontalAlignment="Left" Margin="240,138,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120"/>
-        <Button x:Name="btAdd" Content="Tilføj" HorizontalAlignment="Left" Margin="275,294,0,0" VerticalAlignment="Top" Width="75" Click="btAdd_Click" Style="{StaticResource PrimaryButtonStyle}"/>
-        <Button x:Name="btReturn" Content="Tilbage" HorizontalAlignment="Left" Margin="175,294,0,0" VerticalAlignment="Top" Click="btReturn_Click" Style="{StaticResource PrimaryButtonStyle}"/>
+        <Label x:Name="lblNr" Content="Indtast dit telefonnummer" HorizontalAlignment="Left" Margin="35,170,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.063,-0.307"/>
+        <TextBox x:Name="txtbNr" HorizontalAlignment="Left" Margin="240,174,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120"/>
         <Label x:Name="lblEmail" Content="Indtast din email" HorizontalAlignment="Left" Margin="35,201,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.517,0.287"/>
         <TextBox x:Name="txtbEmail" HorizontalAlignment="Left" Margin="240,205,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120"/>
-        <Label x:Name="lblCustomerNumber" Content="KundeNummer" HorizontalAlignment="Left" Margin="35,232,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.517,0.287"/>
+        <Label x:Name="lblCustomerNumber" Content="Kunde Nummer" HorizontalAlignment="Left" Margin="35,232,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.517,0.287"/>
         <TextBox x:Name="txtbCustomerNumber" HorizontalAlignment="Left" Margin="240,232,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120"/>
+        
+        <Image x:Name="Logo" HorizontalAlignment="Left" Height="83" Margin="35,10,0,0" VerticalAlignment="Top" Width="86" Source="/Images/Billede Vekto.png"/>
+        <Label x:Name="lbl_kunde" Content="Kunde information" HorizontalAlignment="Left" Margin="174,34,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.126,-0.322" Height="34" Width="159"/>
+        <Button x:Name="btAdd" Content="Tilføj" HorizontalAlignment="Left" Margin="275,294,0,0" VerticalAlignment="Top" Width="75" Click="btAdd_Click" Style="{StaticResource PrimaryButtonStyle}"/>
+        <Button x:Name="btReturn" Content="Tilbage" HorizontalAlignment="Left" Margin="175,294,0,0" VerticalAlignment="Top" Click="btReturn_Click" Style="{StaticResource PrimaryButtonStyle}"/>
+        
+        
     </Grid>
 </Window>
