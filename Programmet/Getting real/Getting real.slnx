@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="Getting real/Getting_real.csproj" Id="ea9f2933-0328-429d-9f51-9598e5ec6d66" />
+  <Project Path="UnitTestProject1/UnitTestProject1.csproj" Id="02c11a76-88f6-4ccd-b3d5-f08bda088974" />
 </Solution>
