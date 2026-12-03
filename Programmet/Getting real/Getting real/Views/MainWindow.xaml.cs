@@ -27,8 +27,7 @@ namespace Getting_real
         {
             InitializeComponent();
             cvm = new CustomerViewModel();
-            lbCustomers.DataContext = cvm;
-
+            DataContext = cvm;
 
             rvm = new RepairCaseViewModel();
             dgRepairCases.DataContext = rvm;

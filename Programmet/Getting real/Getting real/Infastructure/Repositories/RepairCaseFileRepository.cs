@@ -33,35 +33,12 @@ namespace Getting_real.Infastructure.Repositories
             //    CreateUser("Kristina", "Swagger", 60679090, "kjeldsen@gmail.com", 1);
             //}
         }
-        public void CreateRepairCase(string defectDesc, string defectHeader, int frameNumber, string model)
+        public void CreateRepairCase(string defectDesc, string defectHeader, int frameNumber, string model, DateTime startDate)
         {
             //Creates the user and writes it to the botom of the .txt file
             using StreamWriter sw = new StreamWriter(filePath, true);
-            sw.WriteLine($"{defectDesc}|{defectHeader}|{frameNumber}|{model}");
+            sw.WriteLine($"{defectDesc}|{defectHeader}|{frameNumber}|{model}|{startDate}");
         }
-        //public Customer? GetCustomer(string name, string lastName, int number, string email, int CustomerNumberID)
-        //{
-        //    if(!File.Exists(filePath))
-        //        return null;
-        //    foreach (string line in File.ReadAllLines(filePath))
-        //    {
-        //        if (string.IsNullOrWhiteSpace(line))
-        //            continue;
-        //        string[] parts = line.Split('|');
-        //        if (parts.Length == 5)
-
-        //        {
-        //            int parsedNumber = int.Parse(parts[2]);
-        //            int customerNumber = int.Parse(parts[4]);
-
-        //            if (parts[0] == name && parts[1] == lastName && parsedNumber == number && parts[3] == email && customerNumber == CustomerNumberID)
-        //            {
-        //                return new Customer(parts[0], parts[1], parsedNumber, parts[3], customerNumber);
-        //            }
-        //        }
-        //    }
-        //    return null;
-        //}
 
         public List<RepairCase> GetAllRepairCases()
         {
@@ -76,10 +53,15 @@ namespace Getting_real.Infastructure.Repositories
                     continue;
 
                 string[] parts = line.Split('|'); //splits the line when | is met and puts it in a array
-                if (parts.Length == 4 && //checs of alle the parts are there 
-                    int.TryParse(parts[2], out int parsedFrameNumber));
+                if (parts.Length >= 4 &&
+                    int.TryParse(parts[2], out int parsedFrameNumber))
                 {
-                    repairCase.Add(new RepairCase(parts[0], parts[1], parsedFrameNumber, parts[3]));
+                    DateTime parsedStartDate = parts.Length >= 5 &&
+                        DateTime.TryParse(parts[4], out DateTime storedStartDate)
+                        ? storedStartDate
+                        : DateTime.Now;
+
+                    repairCase.Add(new RepairCase(parts[0], parts[1], parsedFrameNumber, parts[3], parsedStartDate));
                 }
             }
 

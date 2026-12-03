@@ -235,7 +235,7 @@
                                 <DataGrid.Columns>
                                     <DataGridTextColumn Header="Sags-ID" Binding="{Binding RepairNumber}" Width="90"/>
                                     <DataGridTextColumn Header="Cykel" Binding="{Binding Model}" Width="140"/>
-                                    <DataGridTextColumn Header="Problem" Binding="{Binding DefectDesc}" Width="*"/>
+                                    <DataGridTextColumn Header="Problem" Binding="{Binding DefectHeader}" Width="*"/>
                                     <DataGridTextColumn Header="Status" Binding="{Binding Status}" Width="120"/>
                                     <DataGridTextColumn Header="Dato" Binding="{Binding StartDate, StringFormat=dd. MMM yyyy}" Width="120"/>
                                 </DataGrid.Columns>

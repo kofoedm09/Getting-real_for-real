@@ -37,7 +37,7 @@ namespace Getting_real
                 MessageBox.Show("Alle felterne skal være udfyldt");
                 return;
             }
-            repository.CreateRepairCase(tbFejlOverskrift.Text, tbModel.Text, FrameNumber, tbFejlBeksrivelse.Text);
+            repository.CreateRepairCase(tbFejlOverskrift.Text, tbModel.Text, FrameNumber, tbFejlBeksrivelse.Text, DateTime.Now);
 
             Close();
         }

@@ -37,35 +37,27 @@ namespace Getting_real
 		public StatusEnum Status { get; set; }
 
 		//Start date of repaircase
-		private DateTime startDate;
 		public DateTime StartDate { get; set; }
 
-		//End date of repaircase
-		private DateTime endDate;
-		public DateTime EndDate { get; set; }
-
 		//Frame number of bicycle
-		private int frameNumber;
 		public int FrameNumber { get; set; }
 
 		//Model of bicycle
-		private string model;
 		public string Model { get; set; }
 
 		//Constructor runs when new RepairCase is created
-		public RepairCase(string defectHeader, string model, int frameNumber, string defectDesc)
+		public RepairCase(string defectHeader, string model, int frameNumber, string defectDesc, DateTime startDate)
         {
 			DefectDesc = defectDesc;
 			DefectHeader = defectHeader;
 			FrameNumber = frameNumber;
 			Model = model;
+			StartDate = startDate;
 			//repairNumber set to caseNumAuto  // caseNumAuto updated by +1 afterwards
             repairNumber = caseNumAuto;
             caseNumAuto += 1;
             // Status value set to Oprettet
-            status = StatusEnum.Oprettet;
-			//startDate for the RepairCase is set
-			StartDate = DateTime.Now;
+			Status = StatusEnum.Oprettet;
         }
     }
 }

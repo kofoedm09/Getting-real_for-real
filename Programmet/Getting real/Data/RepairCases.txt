@@ -5,3 +5,5 @@ DefectHeader|model|2342344|DefectDesc
 Overskrift|Model|1234567|Beskrivelse
 DU LUGTER|ASDFADS|1234567|MMMMMM
 Fejl|Kildemose|234|Der skal skiftes et jul
+overskrift|Trek|21|beskrivelse
+overskrift|Cykel|213|beskrivelse
