@@ -15,7 +15,7 @@ namespace Getting_real.Models
         public int CustomerID { get; set; }
 
         //Collects the 2 names to a full name for the UI
-        public string FullName => $"{Name} {LastName}"; // hello 
+        public string FullName => $"{Name} {LastName}";  
 
         public Customer(string name, string lastName, int number, string email, int customerID)
         {
